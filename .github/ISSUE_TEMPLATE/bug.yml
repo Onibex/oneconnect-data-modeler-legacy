@@ -1,0 +1,54 @@
+# SPDX-License-Identifier: LicenseRef-PolyForm-Strict-1.0.0 OR LicenseRef-PolyForm-Free-Trial-1.0.0
+# Copyright (c) 2026 Onibex, LLC. All rights reserved.
+#
+# Part of Onibex OneConnect Data Modeler V1 for SAP ECC.
+# Source-available under PolyForm Strict 1.0.0 / PolyForm Free Trial 1.0.0.
+# Commercial licenses: contact@onibex.com - see LICENSE.
+
+name: Bug
+description: The Data Modeler V1 for SAP ECC does not behave as its documentation says.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Before you paste screenshots, logs or dumps, take out customer names, system
+        IDs, clients, host names, users and business data. A security vulnerability
+        does not go here: see [SECURITY.md](../blob/main/SECURITY.md).
+
+  - type: textarea
+    id: behavior
+    attributes:
+      label: Expected and actual behavior
+      description: What the documentation led you to expect, and what the system did instead.
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Transaction, program or function module, the customizing involved and the input, in order.
+    validations:
+      required: true
+
+  - type: input
+    id: object
+    attributes:
+      label: Object
+      description: The ABAP object involved, if you know it (for example a function module or a program of package ZONIBEX_DL).
+
+  - type: input
+    id: release
+    attributes:
+      label: SAP release
+      description: SAP_BASIS release and support package level of the system (System > Status).
+    validations:
+      required: true
+
+  - type: textarea
+    id: messages
+    attributes:
+      label: Messages, logs or short dump
+      description: The message text, the application log entry (SLG1) or the short dump header (ST22).
+      render: text

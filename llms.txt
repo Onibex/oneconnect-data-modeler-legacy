@@ -1,0 +1,48 @@
+# Onibex OneConnect Data Modeler V1 for SAP ECC — ABAP source code (abapGit)
+
+> ABAP source code of the Onibex OneConnect Data Modeler V1 for SAP ECC, Phase 1 (Model) of OneConnect: one abapGit package (ZONIBEX_DL, 264 development objects including 18 function modules) that captures SAP ECC business documents through workflow events and enhancements, reads existing data with reports, and sends it to OneConnect. Developed and delivered on SAP_BASIS 7.40. Version 1.0.0. Source-available (PolyForm Strict 1.0.0 or PolyForm Free Trial 1.0.0), not open source; commercial license available from Onibex. Documentation in English and Spanish.
+
+## Documentation (English)
+
+- [Documentation index](https://github.com/Onibex/oneconnect-data-modeler-legacy/blob/main/docs/en/README.md): sections and pages of the English documentation.
+- [Overview](https://github.com/Onibex/oneconnect-data-modeler-legacy/blob/main/docs/en/01-overview/README.md): what the product is and what the package contains.
+- [Installation](https://github.com/Onibex/oneconnect-data-modeler-legacy/blob/main/docs/en/02-installation/README.md): requirements and installation order.
+- [Import with abapGit](https://github.com/Onibex/oneconnect-data-modeler-legacy/blob/main/docs/en/02-installation/01-import-with-abapgit.md): importing the package into SAP ECC.
+- [Post-installation steps](https://github.com/Onibex/oneconnect-data-modeler-legacy/blob/main/docs/en/02-installation/02-post-installation.md): steps after the import.
+- [User manuals](https://github.com/Onibex/oneconnect-data-modeler-legacy/blob/main/docs/en/03-user-manuals/README.md): index of the manuals for using the SAP Data Modeler.
+- [Reference](https://github.com/Onibex/oneconnect-data-modeler-legacy/blob/main/docs/en/04-reference/README.md): package and object reference.
+- [Package ZONIBEX_DL](https://github.com/Onibex/oneconnect-data-modeler-legacy/blob/main/docs/en/04-reference/01-zonibex-dl.md): purpose and components of the package.
+- [Object list](https://github.com/Onibex/oneconnect-data-modeler-legacy/blob/main/docs/en/04-reference/02-object-list.md): the development objects of the package.
+
+## Documentación (Español)
+
+- [Índice de la documentación](https://github.com/Onibex/oneconnect-data-modeler-legacy/blob/main/docs/es/README.md): secciones y páginas de la documentación en español.
+- [Visión general](https://github.com/Onibex/oneconnect-data-modeler-legacy/blob/main/docs/es/01-overview/README.md): qué es el producto y qué contiene el paquete.
+- [Instalación](https://github.com/Onibex/oneconnect-data-modeler-legacy/blob/main/docs/es/02-installation/README.md): requisitos y orden de instalación.
+- [Importación con abapGit](https://github.com/Onibex/oneconnect-data-modeler-legacy/blob/main/docs/es/02-installation/01-import-with-abapgit.md): importación del paquete a SAP ECC.
+- [Pasos posteriores a la instalación](https://github.com/Onibex/oneconnect-data-modeler-legacy/blob/main/docs/es/02-installation/02-post-installation.md): pasos después de la importación.
+- [Manuales de usuario](https://github.com/Onibex/oneconnect-data-modeler-legacy/blob/main/docs/es/03-user-manuals/README.md): índice de los manuales para usar el SAP Data Modeler.
+- [Referencia](https://github.com/Onibex/oneconnect-data-modeler-legacy/blob/main/docs/es/04-reference/README.md): referencia del paquete y de los objetos.
+- [Paquete ZONIBEX_DL](https://github.com/Onibex/oneconnect-data-modeler-legacy/blob/main/docs/es/04-reference/01-zonibex-dl.md): propósito y componentes del paquete.
+- [Lista de objetos](https://github.com/Onibex/oneconnect-data-modeler-legacy/blob/main/docs/es/04-reference/02-object-list.md): los objetos de desarrollo del paquete.
+
+## Repository and legal files
+
+- [README](https://github.com/Onibex/oneconnect-data-modeler-legacy/blob/main/README.md): overview, contents, requirements, quick start and FAQ (English and Spanish).
+- [Changelog](https://github.com/Onibex/oneconnect-data-modeler-legacy/blob/main/CHANGELOG.md): release history.
+- [Contributing](https://github.com/Onibex/oneconnect-data-modeler-legacy/blob/main/CONTRIBUTING.md): issues, pull requests and license headers.
+- [Security policy](https://github.com/Onibex/oneconnect-data-modeler-legacy/blob/main/SECURITY.md): private vulnerability reporting.
+- [Support](https://github.com/Onibex/oneconnect-data-modeler-legacy/blob/main/SUPPORT.md): Help Center and support contacts.
+- [License](https://github.com/Onibex/oneconnect-data-modeler-legacy/blob/main/LICENSE): PolyForm Strict 1.0.0 or PolyForm Free Trial 1.0.0.
+- [Commercial license](https://github.com/Onibex/oneconnect-data-modeler-legacy/blob/main/COMMERCIAL-LICENSE.md): production and commercial use.
+- [Notice](https://github.com/Onibex/oneconnect-data-modeler-legacy/blob/main/NOTICE): copyright, license and trademark notice.
+- [Third-party notices](https://github.com/Onibex/oneconnect-data-modeler-legacy/blob/main/THIRD-PARTY-NOTICES.md): third-party components and their licenses.
+- [Citation metadata](https://github.com/Onibex/oneconnect-data-modeler-legacy/blob/main/CITATION.cff): how to cite this software.
+
+## Related
+
+- [Onibex OneConnect documentation](https://github.com/Onibex/oneconnect-docs): the three phases of OneConnect and the SAP Data Modeler manuals.
+- [Onibex Help Center](https://help.onibex.com): product help articles.
+- [Onibex](https://onibex.com): company website.
+
+Onibex is an independent company and is not endorsed by, sponsored by, or affiliated with SAP SE.

@@ -1,0 +1,31 @@
+# NOTE: 'license:' is intentionally omitted — the CFF 1.2.0 schema only accepts
+# identifiers from the official SPDX License List, and PolyForm Strict 1.0.0 /
+# PolyForm Free Trial 1.0.0 are not on it. 'license-url' is the CFF field designed
+# for that case; the SPDX LicenseRef- identifiers belong in source headers, SBOMs
+# and LICENSE — never in this field.
+# Validate before committing:  pipx run cffconvert --validate
+cff-version: 1.2.0
+message: "If you reference this project, please cite it as below."
+title: "Onibex OneConnect Data Modeler V1 for SAP ECC — ABAP source code (abapGit)"
+abstract: >-
+  ABAP source code of the Onibex OneConnect Data Modeler V1 for SAP ECC:
+  one abapGit package (ZONIBEX_DL) that captures SAP ECC business documents
+  through workflow events and enhancements, reads existing data with
+  reports, and sends it to OneConnect.
+type: software
+authors:
+  - name: "Onibex, LLC"
+    website: "https://onibex.com"
+license-url: "https://polyformproject.org/licenses/strict/1.0.0"
+version: "1.0.0"
+url: "https://onibex.com"
+repository-code: "https://github.com/Onibex/oneconnect-data-modeler-legacy"
+keywords:
+  - oneconnect
+  - data-modeler
+  - sap
+  - sap-ecc
+  - abap
+  - abapgit
+  - workflow-events
+  - data-products
